@@ -1,6 +1,6 @@
 # Ilyas Omar
 
-👨‍💻 Full-stack web developer working with Next.js, TypeScript and PostgreSQL. 🤖 I also build AI-powered apps and have an interest in Python and FastAPI.
+👨‍💻 Full-stack web developer working with Next.js, TypeScript and PostgreSQL. 🤖 I also build AI-powered apps, and I'm expanding my backend work with Python and FastAPI.
 
 ## 🛠️ Technologies & Tools
 
